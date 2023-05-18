@@ -12,3 +12,9 @@ Mission 2 - Choisissez les planètes qui seront explorées (Stream).
 Mission 3 - Déterminer la trajectoire à suivre (Graph).      
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;On veut :   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Définir une trajectoir en navigant de planètes en planètes.  
+
+
+Classes nécessaires :  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Planète
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Galaxie (graph)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- GPS (Choix planète et Trajectoire)
